@@ -43,6 +43,10 @@ affinity: {}
 
 priorityClassName: ""
 
+# Time (in seconds) Kubernetes waits for the delegate pod to drain in-flight tasks after SIGTERM before force-killing it.
+# Increase this if delegate-executed tasks can run longer than the default.
+terminationGracePeriodSeconds: 600
+
 delegateName: harness-delegate-ng
 
 deployMode: "KUBERNETES"
