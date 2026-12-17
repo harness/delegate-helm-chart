@@ -68,7 +68,7 @@ spec:
         {{- end }}
     spec:
       serviceAccountName: {{ include "harness-delegate-ng.serviceAccountName" . }}
-      terminationGracePeriodSeconds: {{ .Values.terminationGracePeriodSeconds }}
+      terminationGracePeriodSeconds: {{ .Values.terminationGracePeriodSeconds | default 600 }}
       restartPolicy: Always
       {{- if .Values.imagePullSecret }}
       imagePullSecrets:
