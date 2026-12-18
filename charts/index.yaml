@@ -2,6 +2,16 @@ apiVersion: v1
 entries:
   harness-delegate-ng:
   - apiVersion: v2
+    appVersion: 26.11.90506
+    created: "2026-12-02T15:40:14.138851414Z"
+    description: A Helm chart for deploying harness-delegate
+    digest: 6d9b15bdcd277e34ecf4616df9dda18fbf4c2db58d8c634dd46e27368bbf6571
+    name: harness-delegate-ng
+    type: application
+    urls:
+    - harness-delegate-ng-1.0.35.tgz
+    version: 1.0.35
+  - apiVersion: v2
     appVersion: 26.10.90313
     created: "2026-11-10T16:12:16.043157512Z"
     description: A Helm chart for deploying harness-delegate
@@ -331,4 +341,4 @@ entries:
     urls:
     - harness-delegate-ng-1.0.0.tgz
     version: 1.0.0
-generated: "2026-11-10T16:12:16.041185675Z"
+generated: "2026-12-02T15:40:14.136986242Z"
